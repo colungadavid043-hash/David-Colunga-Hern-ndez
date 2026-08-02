@@ -1,8 +1,8 @@
 
 # Hola, soy David 👋
 
-🎯 Data Analyst en formación  
-💻 Python | SQL | Tableau  
+🎯 Data Analyst   
+💻 Python | SQL | Tableau | Power BI | Excel
 📍 Ciudad de México  
 
 ---
